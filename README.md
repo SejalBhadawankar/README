@@ -22,7 +22,7 @@ I am continuously expanding my knowledge and skillset. Some of the things I'm cu
 - Frameworks like spring boot, hibernate
 - RESTful API development
 - Data structures and algorithms
-- 
+  
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=PEAR2510)]
 
 ## 📫 How to Reach Me
